@@ -77,3 +77,7 @@ not yet recognised as a wanted protocol are dropped first.
 - TCP handshakes and bare ACKs are not captured, as they carry no protocol data.
 - Tunnelled traffic (GRE, VXLAN, GTP) is not unwrapped.
 - Only the ports, not RTP media itself, are extracted from SDP.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
